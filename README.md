@@ -55,3 +55,6 @@ printf("Hello, World")
 - [x] 완료한 일 (대괄호 안에 소문자 x)
 
 2주차 시작
+
+gui check
+diff 배우기
